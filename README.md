@@ -2,7 +2,7 @@
 
 Page de présentation de [Dexup](https://dexup.netlify.app), l'app pour suivre sa collection de cartes Pokémon TCG.
 
-Site statique, sans build : `index.html`, `styles.css`, `script.js` et `assets/`. Même direction artistique que l'app (monochrome, police en points Doto, icônes en matrice de points reprises de [DexupApp](https://github.com/DexupTeam/DexupApp)).
+Site statique, sans build : `index.html`, les pages `mentions-legales.html`, `confidentialite.html` et `conditions.html`, `styles.css`, `script.js` et `assets/`. Même direction artistique que l'app (monochrome, police en points Doto, icônes en matrice de points reprises de [DexupApp](https://github.com/DexupTeam/DexupApp)).
 
 ## En local
 

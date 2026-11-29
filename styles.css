@@ -264,3 +264,31 @@ h1, h2, h3, p { margin: 0; }
 .chip:hover { border-color: var(--ink-3); color: var(--ink); }
 .chip.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
 @media (max-width: 600px) { .browser-bar span { font-size: 11px; transform: none; } }
+
+/* ── Pied de page : liens légaux ─────────────────────────── */
+.foot-links { flex-wrap: wrap; row-gap: 8px; }
+.foot-links a[aria-current] { text-decoration-thickness: 2px; color: var(--signal); }
+.foot-copy { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+
+/* ── Pages légales ───────────────────────────────────────── */
+.top-cta { margin-left: auto; }
+.doc { max-width: calc(780px + 2 * var(--gutter)); margin: 0 auto; padding: clamp(36px, 6vw, 72px) var(--gutter) 0; overflow-wrap: break-word; }
+.doc .h2 { margin-top: 10px; }
+.doc h2 { font-family: var(--display); font-weight: 400; font-size: 26px; line-height: 1.2; margin: 40px 0 12px; }
+.doc p, .doc ul, .doc address { margin: 0 0 12px; color: var(--ink-2); }
+.doc ul { padding-left: 20px; }
+.doc li { margin-bottom: 6px; }
+.doc address { font-style: normal; }
+.doc a { color: var(--ink); }
+.doc .doc-date { margin-top: 10px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+.doc table { width: 100%; border-collapse: collapse; margin: 0 0 16px; background: var(--surface); font-size: 14px; }
+.doc th, .doc td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.doc th { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+@media (max-width: 600px) {
+  .doc thead { position: absolute; left: -999px; }
+  .doc table, .doc tbody, .doc tr, .doc td { display: block; }
+  .doc tr { border: 1px solid var(--line); margin-bottom: 10px; }
+  .doc td { border: 0; padding: 6px 12px; }
+  .doc td:first-child { font-weight: 600; color: var(--ink); padding-top: 10px; }
+  .doc td:last-child { font-family: var(--mono); font-size: 12px; color: var(--ink-2); padding-bottom: 10px; }
+}
