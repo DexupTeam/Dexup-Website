@@ -169,7 +169,7 @@ document.querySelectorAll('[data-rail]').forEach((btn) => btn.addEventListener('
 const desk = document.getElementById('desk-shot');
 document.querySelectorAll('.chip[data-shot]').forEach((chip, _, chips) => chip.addEventListener('click', () => {
   chips.forEach((c) => { c.classList.toggle('is-active', c === chip); c.setAttribute('aria-pressed', c === chip); });
-  const src = `assets/screens/desktop-${chip.dataset.shot}.webp`;
+  const src = `assets/screens/desktop-${chip.dataset.shot}.webp?v=2`;
   if (desk.getAttribute('src') === src) return;
   const next = new Image();
   next.src = src;
