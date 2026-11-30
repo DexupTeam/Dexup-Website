@@ -15,3 +15,7 @@ puis http://localhost:5180.
 ## Déploiement
 
 Netlify, dossier publié : la racine (`netlify.toml`). Les captures d'écran de `assets/screens/` viennent de l'app en taille téléphone (390 × 844).
+
+## Contact
+
+[team@dexup.fr](mailto:team@dexup.fr)
