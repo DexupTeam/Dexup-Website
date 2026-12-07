@@ -94,6 +94,7 @@ const REVEALS = [
   ['.feature, .step', '', 90],
   ['.stat', '', 90],
   ['.faq details', '', 60],
+  ['.contact', 'reveal-zoom', 0],
   ['.rail-item', '', 80],
   ['.shots .phone', 'reveal-phone', 160],
   ['.browser, .scan-art, .chips', 'reveal-zoom', 0],
@@ -179,4 +180,27 @@ document.querySelectorAll('.chip[data-shot]').forEach((chip, _, chips) => chip.a
     desk.alt = chip.dataset.caption;
     desk.classList.remove('is-swapping');
   }, 180));
+}));
+
+// ── Contact : copie de l'adresse ──
+document.querySelectorAll('[data-copy]').forEach((btn) => btn.addEventListener('click', async () => {
+  const note = document.querySelector('.contact-note');
+  const legacyCopy = () => {
+    const t = Object.assign(document.createElement('textarea'), { value: btn.dataset.copy });
+    t.style.cssText = 'position:fixed;opacity:0';
+    document.body.append(t);
+    t.select();
+    const ok = document.execCommand('copy');
+    t.remove();
+    if (!ok) throw new Error('copy');
+  };
+  try {
+    try { await navigator.clipboard.writeText(btn.dataset.copy); } catch { legacyCopy(); }
+    btn.textContent = 'Adresse copiée';
+    if (note) note.textContent = `${btn.dataset.copy} est dans ton presse-papiers.`;
+  } catch {
+    if (note) note.textContent = `Copie impossible : sélectionne ${btn.dataset.copy} à la main.`;
+  }
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.textContent = "Copier l'adresse"; }, 2200);
 }));
